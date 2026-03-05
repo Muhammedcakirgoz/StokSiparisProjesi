@@ -1,0 +1,64 @@
+﻿.\gradlew.bat : WARNING
+: A restricted method i
+n java.lang.System has 
+been called
+At line:1 char:1
++ .\gradlew.bat assembl
+eDebug 2>&1 | Out-File 
+-Encoding utf8 C:\Users
+\m ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (WARNING: A re   
+ st...has been call    
+ed:String) [], Rem    o
+teException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+WARNING: java.lang.Syst
+em::load has been calle
+d by net.rubygrapefruit
+.platform.internal.Nati
+veLibraryLoader in an u
+nnamed module (file:/C:
+/Users/mami9/.gradle/wr
+apper/dists/gradle-8.11
+.1-bin/bpt9gzteqjrbo1mj
+rsomdt32c/gradle-8.11.1
+/lib/native-platform-0.
+22-milestone-26.jar)
+WARNING: Use --enable-n
+ative-access=ALL-UNNAME
+D to avoid a warning fo
+r callers in this modul
+e
+WARNING: Restricted met
+hods will be blocked in
+ a future release unles
+s native access is enab
+led
+
+
+FAILURE: Build failed w
+ith an exception.
+
+* What went wrong:
+25.0.2
+
+* Try:
+> Run with --stacktrace
+ option to get the stac
+k trace.
+> Run with --info or --
+debug option to get mor
+e log output.
+> Run with --scan to ge
+t full insights.
+> Get more help at http
+s://help.gradle.org.
+
+BUILD FAILED in 467ms

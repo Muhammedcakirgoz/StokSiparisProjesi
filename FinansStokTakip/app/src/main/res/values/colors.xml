@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="primary">#FF1565C0</color>
+    <color name="primary_variant">#FF0D47A1</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#FFBBDEFB</color>
+    <color name="on_primary_container">#FF0D47A1</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#FF00897B</color>
+    <color name="secondary_variant">#FF00695C</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="secondary_container">#FFB2DFDB</color>
+    <color name="on_secondary_container">#FF004D40</color>
+
+    <!-- Tertiary -->
+    <color name="tertiary">#FFFFA000</color>
+    <color name="on_tertiary">#FFFFFFFF</color>
+    <color name="tertiary_container">#FFFFE082</color>
+    <color name="on_tertiary_container">#FFE65100</color>
+
+    <!-- Background / Surface -->
+    <color name="background">#FFF5F7FA</color>
+    <color name="on_background">#FF1C1B1F</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="on_surface">#FF1C1B1F</color>
+    <color name="surface_variant">#FFE7E0EC</color>
+    <color name="on_surface_variant">#FF49454F</color>
+
+    <!-- Error -->
+    <color name="error">#FFD32F2F</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="error_container">#FFFFCDD2</color>
+    <color name="on_error_container">#FFB71C1C</color>
+
+    <!-- Order Status Colors -->
+    <color name="status_created">#FFFFC107</color>
+    <color name="status_created_bg">#1AFFC107</color>
+    <color name="status_paid">#FF1E88E5</color>
+    <color name="status_paid_bg">#1A1E88E5</color>
+    <color name="status_shipped">#FF43A047</color>
+    <color name="status_shipped_bg">#1A43A047</color>
+    <color name="status_cancelled">#FFE53935</color>
+    <color name="status_cancelled_bg">#1AE53935</color>
+
+    <!-- Utility -->
+    <color name="divider">#1F000000</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="out_of_stock_bg">#1AE53935</color>
+    <color name="out_of_stock_text">#FFE53935</color>
+    <color name="in_stock_text">#FF43A047</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hint_color">#FF9E9E9E</color>
+    <color name="gradient_start">#FF1565C0</color>
+    <color name="gradient_end">#FF0D47A1</color>
+</resources>

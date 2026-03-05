@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Finans Stok Takip</string>
+
+    <!-- Auth -->
+    <string name="login_title">Giriş Yap</string>
+    <string name="register_title">Kayıt Ol</string>
+    <string name="username_hint">Kullanıcı Adı</string>
+    <string name="password_hint">Şifre</string>
+    <string name="login_button">Giriş Yap</string>
+    <string name="register_button">Kayıt Ol</string>
+    <string name="no_account">Hesabın yok mu? Kayıt ol</string>
+    <string name="have_account">Zaten hesabın var mı? Giriş yap</string>
+    <string name="select_role">Rol Seçin</string>
+    <string name="role_user">Kullanıcı (USER)</string>
+    <string name="role_admin">Yönetici (ADMIN)</string>
+    <string name="login_success">Giriş başarılı!</string>
+    <string name="register_success">Kayıt başarılı!</string>
+    <string name="login_error">Giriş başarısız. Bilgilerinizi kontrol edin.</string>
+    <string name="register_error">Kayıt başarısız.</string>
+    <string name="field_required">Bu alan zorunludur</string>
+    <string name="welcome_message">Hoş geldin, %s!</string>
+
+    <!-- Main -->
+    <string name="products">Ürünler</string>
+    <string name="orders">Siparişler</string>
+    <string name="add_product">Ürün Ekle</string>
+    <string name="my_orders">Siparişlerim</string>
+    <string name="create_order">Sipariş Oluştur</string>
+    <string name="logout">Çıkış Yap</string>
+    <string name="logout_confirm">Çıkış yapmak istediğinize emin misiniz?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+
+    <!-- Products -->
+    <string name="product_name">Ürün Adı</string>
+    <string name="product_price">Fiyat</string>
+    <string name="stock_quantity">Stok Miktarı</string>
+    <string name="out_of_stock">Stokta Yok</string>
+    <string name="in_stock">Stokta: %d</string>
+    <string name="price_format">₺%.2f</string>
+    <string name="add_product_success">Ürün başarıyla eklendi!</string>
+    <string name="add_product_error">Ürün eklenirken hata oluştu</string>
+    <string name="update_stock">Stok Güncelle</string>
+    <string name="update_stock_success">Stok güncellendi!</string>
+    <string name="update_stock_error">Stok güncellenirken hata oluştu</string>
+    <string name="new_stock_quantity">Yeni Stok Miktarı</string>
+    <string name="update">Güncelle</string>
+    <string name="cancel">İptal</string>
+    <string name="no_products">Henüz ürün bulunmuyor</string>
+    <string name="save">Kaydet</string>
+
+    <!-- Orders -->
+    <string name="order_id">Sipariş #%d</string>
+    <string name="order_total">Toplam: ₺%.2f</string>
+    <string name="order_date">Tarih: %s</string>
+    <string name="order_status">Durum: %s</string>
+    <string name="order_detail_title">Sipariş Detayı</string>
+    <string name="quantity_label">Adet: %d</string>
+    <string name="unit_price_label">Birim: ₺%.2f</string>
+    <string name="item_total_label">₺%.2f</string>
+    <string name="create_order_success">Sipariş oluşturuldu!</string>
+    <string name="create_order_error">Sipariş oluşturulurken hata oluştu</string>
+    <string name="no_orders">Henüz sipariş bulunmuyor</string>
+    <string name="order_items_title">Sipariş Kalemleri</string>
+    <string name="add_to_order">Sepete Ekle</string>
+    <string name="cart_items">Sepet (%d ürün)</string>
+    <string name="place_order">Sipariş Ver</string>
+    <string name="empty_cart">Sepetiniz boş. Lütfen ürün ekleyin.</string>
+    <string name="quantity">Adet</string>
+    <string name="select_quantity">Miktar Seçin</string>
+    <string name="status_update_success">Durum güncellendi!</string>
+    <string name="status_update_error">Durum güncellenirken hata oluştu</string>
+    <string name="update_status">Durumu Güncelle</string>
+    <string name="select_status">Durum Seçin</string>
+    <string name="loading">Yükleniyor...</string>
+    <string name="error_occurred">Bir hata oluştu</string>
+    <string name="network_error">Bağlantı hatası. İnternet bağlantınızı kontrol edin.</string>
+    <string name="retry">Tekrar Dene</string>
+
+    <!-- Status Labels -->
+    <string name="status_created">Oluşturuldu</string>
+    <string name="status_paid">Ödendi</string>
+    <string name="status_shipped">Kargoda</string>
+    <string name="status_cancelled">İptal Edildi</string>
+</resources>
